@@ -1,0 +1,26 @@
+server:
+  http_listen_port: 9080
+  grpc_listen_port: 0
+
+positions:
+  filename: /tmp/positions.yaml
+
+clients:
+  - url: http://localhost:9000/ingest
+    batchwait: 1s
+    batchsize: 102400
+    backoff_config:
+      min_period: 500ms
+      max_period: 5s
+    timeout: 10s
+
+scrape_configs:
+  - job_name: myapp-logs
+    static_configs:
+      - targets:
+          - localhost
+        labels:
+          job: myapp
+          host: myserver
+          __path__: /home/lucifer/Projects/logForwarder/logs/test.log
+

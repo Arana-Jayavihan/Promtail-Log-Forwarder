@@ -1,0 +1,4 @@
+asyncio
+aiohttp
+snappy-python
+protobuf
