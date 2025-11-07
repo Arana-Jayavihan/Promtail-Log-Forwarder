@@ -11,7 +11,7 @@ clients:
     batchsize: 102400
     backoff_config:
       min_period: 500ms
-      max_period: 5s
+      max_period: 10m
     timeout: 10s
 
 scrape_configs:

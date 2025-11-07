@@ -2,3 +2,4 @@ asyncio
 aiohttp
 snappy-python
 protobuf
+aiofiles

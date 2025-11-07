@@ -20,6 +20,7 @@
         python313Packages.aiohttp
         python313Packages.protobuf
         python313Packages.python-snappy
+        python313Packages.aiofiles
       ])
       ++
       (with pkgs; [
